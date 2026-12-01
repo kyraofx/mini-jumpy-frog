@@ -75,7 +75,7 @@ Players control a frog swimming through underwater kelp, avoiding obstacles and 
 
 ### Live Demo
 
-[Play Jumpy Frog](https://kyraofx.github.io/jumpy_frog/)
+[Play Jumpy Frog](https://kyraofx.github.io/mini-jumpy-frog/)
 
 ### Run Locally
 
