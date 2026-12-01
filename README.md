@@ -82,8 +82,8 @@ Players control a frog swimming through underwater kelp, avoiding obstacles and 
 Clone the repository:
 
 ```bash
-git clone https://github.com/kyraofx/jumpy_frog.git
-cd jumpy_frog
+git clone https://github.com/kyraofx/mini-jumpy-frog.git
+cd mini-jumpy-frog
 ```
 
 Open `index.html` in your browser.
