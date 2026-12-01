@@ -2,7 +2,7 @@
 
 A lightweight browser game in which a frog swims through moving underwater obstacles, built using vanilla JavaScript and the HTML Canvas API.
 
-*Part of [MiniLab](https://github.com/kyraofx/mini-lab) — a collection of hands-on technical learning projects.*
+*Part of [Workshop](https://github.com/kyraofx/workshop) — a collection of hands-on technical learning projects.*
 
 **Category:** Game Development  
 **Learning Focus:** Browser Game Development  
@@ -92,8 +92,8 @@ No external dependencies, package installation, or build step is required.
 
 ---
 
-### About MiniLab
+### About Workshop
 
-MiniLab is my personal collection of small technical projects created to explore technologies through hands-on learning and experimentation.
+Workshop is my personal collection of small technical projects created to explore technologies through hands-on learning and experimentation.
 
 Projects are intentionally limited in scope. They may be deployed, run locally, remain experimental, or be unfinished. They are not intended for production use or active maintenance.
