@@ -1,83 +1,99 @@
 # Jumpy Frog
 
-Jumpy Frog is a beginner-friendly browser game in which a bright green frog swims through moving underwater kelp. It uses a single HTML canvas and has no dependencies, image assets, or build step.
+A lightweight browser game in which a frog swims through moving underwater obstacles, built using vanilla JavaScript and the HTML Canvas API.
 
-## Live Demo
+*Part of [MiniLab](https://github.com/kyraofx/mini-lab) — a collection of hands-on technical learning projects.*
 
-[Play Jumpy Frog](https://kyraofx.github.io/jumpy_frog/)
+**Category:** Game Development  
+**Learning Focus:** Browser Game Development  
+**Created:** [Month, Year]  
+**Status:** Completed  
+**Availability:** Live Demo
+
+## Overview
+
+Jumpy Frog was created to explore browser-based game development, animation, game physics, and programming logic using JavaScript.
+
+Players control a frog swimming through underwater kelp, avoiding obstacles and earning points as they progress. All game visuals are rendered directly through the Canvas API without external image assets or game engines.
 
 ## Features
 
-- Simple start, playing, and game-over states
-- Space, mouse, and touch controls
-- Randomized gaps between top and bottom kelp
-- Score tracking for every obstacle passed
-- Canvas-drawn frog, kelp, bubbles, water, and ocean floor
-- Responsive layout for desktop and mobile screens
+- Start, playing, and game-over states
+- Keyboard, mouse, and touch controls
+- Randomized obstacle gaps
+- Score tracking
+- Gravity and movement mechanics
+- Collision detection
+- Obstacle recycling
+- Canvas-rendered underwater environment
+- Responsive desktop and mobile layout
 
-## Keyboard Controls
-
-| Control | Action |
-| --- | --- |
-| `Space` | Start, swim upward, or restart |
-| Click or tap | Start, swim upward, or restart |
-
-## Built With
+## Technologies
 
 - HTML
 - CSS
 - Vanilla JavaScript
 - Canvas API
+- GitHub Pages
+
+## How It Works
+
+1. The player starts the game using keyboard, mouse, or touch input.
+2. The animation loop continuously updates and renders the game.
+3. Gravity affects the frog's movement, while player input moves it upward.
+4. Kelp obstacles move across the screen with randomized gaps.
+5. Collision detection determines whether the frog hits an obstacle or screen boundary.
+6. The score increases whenever the frog successfully passes an obstacle.
+7. The game-over state allows the player to restart.
+
+## Key Technical Concepts
+
+- **Canvas rendering:** Draws game characters, obstacles, and environments directly in JavaScript.
+- **Animation loop:** Uses `requestAnimationFrame()` to update and render the game.
+- **State management:** Tracks the start, playing, and game-over states.
+- **Game physics:** Simulates gravity and upward movement.
+- **Collision detection:** Identifies contact between the frog, obstacles, and screen boundaries.
+- **Object recycling:** Repositions obstacles after they leave the screen.
+- **Event handling:** Processes keyboard, mouse, and touch input.
+
+## Controls
+
+| Control | Action |
+|---|---|
+| `Space` | Start, swim upward, or restart |
+| Click or tap | Start, swim upward, or restart |
 
 ## Project Structure
 
-```text
-jumpy_frog/
-├── index.html
-├── style.css
-├── script.js
-├── README.md
-└── prompting_process.md
+- `index.html` — Application structure and game canvas
+- `style.css` — Visual styling and responsive layout
+- `script.js` — Game logic, animation, physics, and controls
+- `prompting_process.md` — Development and prompting documentation
+- `README.md` — Project documentation
+
+## How to Run
+
+### Live Demo
+
+[Play Jumpy Frog](https://kyraofx.github.io/jumpy_frog/)
+
+### Run Locally
+
+Clone the repository:
+
+```bash
+git clone https://github.com/kyraofx/jumpy_frog.git
+cd jumpy_frog
 ```
 
-## Basic Architecture
+Open `index.html` in your browser.
 
-- `index.html` provides the page structure and the canvas where the game appears
-- `style.css` centers the game, adds the page theme, and makes the canvas responsive
-- `script.js` stores game state, updates movement and collisions, draws each frame, and handles controls
+No external dependencies, package installation, or build step is required.
 
-The game loop runs once per animation frame. While the game is active, it updates the frog, obstacles, score, and collisions before drawing the new scene. The `gameState` value decides whether the canvas shows the start screen, active game, or game-over screen.
+---
 
-## Important Concepts
+### About MiniLab
 
-- **Canvas drawing:** Shapes, colors, text, and gradients create every visual directly in JavaScript
-- **Animation loop:** `requestAnimationFrame()` repeatedly updates and redraws the game
-- **Game state:** A string tracks whether the player is at the start, playing, or finished
-- **Physics:** Gravity increases downward speed, while a jump gives the frog upward speed
-- **Collision detection:** The frog's bounds are compared with kelp and screen boundaries
-- **Object recycling:** Kelp that leaves the screen is moved back into the obstacle sequence
-- **Event handling:** Keyboard and pointer events call the same control function
+MiniLab is my personal collection of small technical projects created to explore technologies through hands-on learning and experimentation.
 
-## Run Locally
-
-No build step or package installation is required.
-
-1. Clone the repository:
-
-   ```bash
-   git clone https://github.com/kyraofx/jumpy_frog.git
-   ```
-
-2. Open the project folder:
-
-   ```bash
-   cd jumpy_frog
-   ```
-
-3. Open `index.html` in a modern browser. On macOS, you can run:
-
-   ```bash
-   open index.html
-   ```
-
-You can also double-click `index.html` in Finder.
+Projects are intentionally limited in scope. They may be deployed, run locally, remain experimental, or be unfinished. They are not intended for production use or active maintenance.
